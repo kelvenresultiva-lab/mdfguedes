@@ -649,7 +649,7 @@ html body .sl-rod-rolar{top:-18px;bottom:auto}
 .sl-hero-txt>*{animation:sl-sobe .8s var(--sl-ease) both}
 .sl-hero-txt>:nth-child(1){animation-delay:.1s}.sl-hero-txt>:nth-child(2){animation-delay:.25s}.sl-hero-txt>:nth-child(3){animation-delay:.45s}
 .sl-hero-txt>:nth-child(4){animation-delay:.6s}.sl-hero-txt>:nth-child(5){animation-delay:.75s}.sl-hero-txt>:nth-child(6){animation-delay:.9s}
-html body .sl-hero.sl-hero-noite{background-position-y:calc(50% + var(--py,0px))}
+
 /* CTAs: reflexo que atravessa o botão + pulso dourado no botão da hero */
 @keyframes sl-brilho{0%,55%{left:-60%}100%{left:130%}}
 @keyframes sl-pulso{0%{box-shadow:0 0 0 0 rgba(245,192,0,.55)}70%{box-shadow:0 0 0 10px rgba(245,192,0,0)}100%{box-shadow:0 0 0 0 rgba(245,192,0,0)}}
@@ -1758,7 +1758,7 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     const doc = document.documentElement;
     barra.style.transform = 'scaleX(' + (scrollY / (doc.scrollHeight - innerHeight) || 0) + ')';
     if (calmo) return;
-    if (hero && scrollY < innerHeight * 1.2) hero.style.setProperty('--py', (scrollY * .12).toFixed(1) + 'px');
+
     if (palavras.length) { const n = Math.round(avanco(frase) * palavras.length); palavras.forEach((p, i) => p.classList.toggle('sl-on', i < n)); }
   };
   const agenda = () => { if (!pedido) { pedido = true; requestAnimationFrame(aoRolar); } };
