@@ -1,5 +1,5 @@
-// Servidor local do site da Marcenaria São Lucas (sem dependências).
-// Fica sempre ligado em http://localhost:8988 pelo atalho na pasta Inicializar do Windows.
+// Servidor local do site da MDF Guedes (sem dependências).
+// Fica sempre ligado em http://localhost:8989.
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +11,7 @@ const mime = {
   '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.ico': 'image/x-icon',
   '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.mp4': 'video/mp4', '.webm': 'video/webm',
 };
-const port = Number(process.env.PORT || 8988);
+const port = Number(process.env.PORT || 8989);
 createServer(async (req, res) => {
   try {
     let pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
